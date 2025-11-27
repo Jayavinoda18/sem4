@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Program 8 – Prime Numbers</title>
+    <style>
+        body { font-family: Arial; background:#f8fcff; }
+        .box {
+            width:350px; background:white; padding:20px; 
+            margin:40px auto; border-radius:10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+        h2 { text-align:center; color:#003366; }
+        input[type=number] {
+            width:100%; padding:10px; margin-bottom:12px;
+            border-radius:5px; border:1px solid #888;
+        }
+        input[type=submit] {
+            width:100%; padding:10px; 
+            background:#003366; color:white;
+            border:0; border-radius:5px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Prime Number Finder</h2>
+
+    <form action="program8.php" method="post">
+        Enter n1: <input type="number" name="n1" required>
+        Enter n2: <input type="number" name="n2" required>
+        <input type="submit" value="Find Primes">
+    </form>
+</div>
+
+</body>
+</html>

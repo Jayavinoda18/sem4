@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: #e9eff5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .card {
+        width: 450px;
+        background: #fff;
+        border-radius: 18px;
+        box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+        overflow: hidden;
+        animation: fadeUp 0.8s ease;
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .left-strip {
+        width: 100%;
+        height: 10px;
+        background: linear-gradient(135deg, #ff6a6a, #ff9d3c);
+    }
+
+    .content {
+        padding: 30px;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 26px;
+        color: #333;
+        font-weight: 600;
+    }
+
+    label {
+        font-size: 15px;
+        font-weight: 500;
+        color: #444;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1.5px solid #ccc;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        font-size: 15px;
+        outline: none;
+        transition: 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+        border-color: #ff6a6a;
+        box-shadow: 0 0 5px rgba(255, 120, 120, 0.5);
+    }
+
+    .gender-box label {
+        display: inline-block;
+        margin-right: 15px;
+        font-weight: 500;
+    }
+
+    .gender-box input {
+        width: auto;
+        margin-right: 5px;
+    }
+
+    .events label {
+        margin-bottom: 7px;
+        display: block;
+    }
+
+    .events input {
+        width: auto;
+        margin-right: 8px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        background: #ff6a6a;
+        border-radius: 8px;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ff4b4b;
+        transform: scale(1.02);
+        box-shadow: 0 5px 15px rgba(255, 90, 90, 0.3);
+    }
+
+    /* Thank you box */
+    .thankyou-box {
+        text-align: center;
+        padding: 40px;
+        display: none;
+    }
+
+    .thankyou-box h2 {
+        font-size: 24px;
+        color: #333;
+    }
+
+    .another-btn {
+        background: #ff9d3c;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="left-strip"></div>
+
+    <div class="content" id="form-section">
+
+        <h2>Event Registration</h2>
+
+        <form onsubmit="showMessage(event)">
+
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone:</label>
+            <input type="text" name="phone" required>
+
+            <label>Gender:</label>
+            <div class="gender-box">
+                <label><input type="radio" name="gender" value="Male" required> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+
+            <label>Select Event(s):</label>
+            <div class="events">
+                <label><input type="checkbox" name="event" value="Singing"> Singing</label>
+                <label><input type="checkbox" name="event" value="Dancing"> Dancing</label>
+                <label><input type="checkbox" name="event" value="Drawing"> Drawing</label>
+                <label><input type="checkbox" name="event" value="Speech"> Speech</label>
+            </div>
+
+            <label>Address:</label>
+            <textarea name="address" rows="3"></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </div>
+
+    <!-- Thank You Message -->
+    <div class="thankyou-box" id="thankyou-section">
+        <h2>Your response was recorded.<br>Thank you! 🎉</h2>
+        <button class="another-btn" onclick="anotherResponse()">Another Response</button>
+    </div>
+
+</div>
+
+<script>
+function showMessage(e) {
+    e.preventDefault();
+    document.getElementById("form-section").style.display = "none";
+    document.getElementById("thankyou-section").style.display = "block";
+}
+
+function anotherResponse() {
+    document.getElementById("form-section").style.display = "block";
+    document.getElementById("thankyou-section").style.display = "none";
+    document.querySelector("form").reset();
+}
+</script>
+
+</body>
+</html>

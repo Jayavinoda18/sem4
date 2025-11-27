@@ -1,0 +1,117 @@
+/* ---------------- Global Design ---------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f6f9ff;
+    line-height: 1.6;
+}
+
+/* ---------------- Header ---------------- */
+header {
+    background: #00205b;
+    color: #fff;
+    padding: 25px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* ---------------- Navigation ---------------- */
+nav {
+    background: #ffffff;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    display: inline-block;
+    margin: 10px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #00205b;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background: #00205b;
+    color: #fff;
+}
+
+/* ---------------- Layout ---------------- */
+.container {
+    padding: 30px;
+}
+
+section {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.08);
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #00205b;
+    color: #fff;
+    margin-top: 20px;
+}
+
+/* ---------------- Images ---------------- */
+.campus-img {
+    width: 100%;
+    max-width: 650px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* ---------------- Buttons ---------------- */
+button {
+    background: #00205b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #0a4fd3;
+}
+
+/* ---------------- Forms ---------------- */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    margin-bottom: 12px;
+}
+
+input:focus, textarea:focus {
+    border-color: #00205b;
+    box-shadow: 0 0 5px rgba(0, 32, 91, 0.4);
+}
+.logo {
+    width: 120px;
+    height: auto;
+    margin-bottom: 10px;
+}
+.campus {
+    width: 200px;
+    height: 120px;
+    margin-bottom: 10px;
+}
